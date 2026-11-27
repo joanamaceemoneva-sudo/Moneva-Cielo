@@ -43,16 +43,10 @@
 
     </body>
 
-</html>
-
-<!DOCTYPE html>
-<html>
-<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Guardian Burger</title>
     <link rel="stylesheet" href="style.css">
-</head>
 
 <header>
     <h1>GUARDIAN BURGER</h1>
@@ -87,20 +81,11 @@
     <p>© 2026 Guardian Burger. All Rights Reserved.</p>
 </footer>
 
-</body>
-</html>
-
-<!DOCTYPE html>
-<html>
-<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Guardian Burger</title>
     <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-
+    
 <header>
     <h1>GUARDIAN BURGER</h1>
     <p>PROTECT. BITE. REPEAT.</p>
@@ -146,18 +131,10 @@
     <p>© 2026 Guardian Burger. All Rights Reserved.</p>
 </footer>
 
-</body>
-</html>
-<!DOCTYPE html>
-<html>
-<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Guardian Burger</title>
     <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
 
 <header>
     <h1>GUARDIAN BURGER</h1>
@@ -225,19 +202,12 @@
 
 </div>
 <script src="script.js"></script>
-</body>
 
-<!DOCTYPE html>
-<html>
-<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Guardian Burger</title>
     <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-
+    
 <header>
     <h1>GUARDIAN BURGER</h1>
     <p>PROTECT. BITE. REPEAT.</p>
@@ -267,6 +237,8 @@
     <h3>GUARDIAN BURGER</h3>
     <p>© 2026 Guardian Burger. All Rights Reserved.</p>
 </footer>
-
+</html>
+</head>
 </body>
 </html>
+</body>html
